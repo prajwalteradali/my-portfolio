@@ -35,7 +35,7 @@ const About = () => {
           {/* CV Download Button */}
           <div data-aos="fade-up" data-aos-delay="400" className="mt-8 z-20">
             <a
-              href="./PRAJWALT_RESUME..pdf"
+              href="./PRAJWALT_RESUME.pdf"
               download
               className="px-6 py-3 rounded-full bg-black text-[#ff2a2a] font-bold border-2 border-black hover:bg-white hover:text-black hover:border-white transition-all duration-300 shadow-lg inline-flex items-center gap-2"
             >
