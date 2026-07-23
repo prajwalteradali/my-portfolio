@@ -60,7 +60,7 @@ const Hero = () => {
             </a>
 
             {/* CV Download Button */}
-            <a href="./Prajwal_Teradali_Resume.pdf" download className="px-4 py-2 md:px-6 md:py-2 text-xs md:text-base rounded-full bg-[#ff2a2a] border border-[#ff2a2a] text-white font-semibold hover:bg-[#d61e1e] transition-all duration-300 transform hover:scale-105 shadow-md text-center">
+            <a href="./PRAJWALT_RESUME..pdf" download className="px-4 py-2 md:px-6 md:py-2 text-xs md:text-base rounded-full bg-[#ff2a2a] border border-[#ff2a2a] text-white font-semibold hover:bg-[#d61e1e] transition-all duration-300 transform hover:scale-105 shadow-md text-center">
               Download CV
             </a>
           </div>
